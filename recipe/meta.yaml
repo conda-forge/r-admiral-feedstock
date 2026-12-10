@@ -1,4 +1,4 @@
-{% set version = "1.5.0" %}
+{% set version = "1.6.1" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/admiral_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/admiral/admiral_{{ version }}.tar.gz
-  sha256: 75cebf70eeae3c102b94e0121d7af5062390c9bbc3a3dfac2fb2744a16d0e0dc
+  sha256: 8eb8fc4c8525d1fda8e67cc6f913e0323ee44c5a2b92895d0556a28142786519
 
 build:
   number: 0
